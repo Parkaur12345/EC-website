@@ -10,21 +10,41 @@
      background-size: cover;
         }
         ul{
+            width:90%;
             list-style: none;
             display:flex;
-            gap: 200px;
-            border-radius:20px;
+            gap: 10px;
+            border-radius:18px;
+            margin:20px auto;
+            padding:12px 20px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            align-items:center;
+            justify-content: space-around;
+            position:sticky;
             
         }
         nav{
-background-color: azure;
+background-color:rgba(255,255,255,0.85);
 padding:10px;
-margin: 20px;
+margin: 20px auto;
+width:90%;
  border-radius:20px;
+ box-shadow: 0 5px 15px rgb(0 ,0 ,0 ,0.15);
+ box-shadow:#db4981;
+        }
+        li{
+            color:#5a3040;
+            padding:10px 16px;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor:pointer;
+            transition:0.1s;
         }
         li:hover{
-            color: rgb(234, 234, 241);
-            background-color:rgb(219, 73, 129) ;
+            color:white;
+            background-color:#db4981;
+            transform: translate(-2px);
+            box-shadow:4px 4px 3px red;
             border-radius: 5px;
     }
     
@@ -41,6 +61,9 @@ margin: 20px;
         height: 350px;
         display: flex;
         border-radius: 15px;
+        justify-content: space-between;
+        box-sizing: border-box;
+        flex-direction: column;
         padding:20px;
         box-shadow:0 5px 15px rgba(0,0,0,0.3);
 
@@ -81,7 +104,7 @@ background-repeat: no-repeat;
         background-repeat: no-repeat;
     }
     .card6{
-         background-image: url(silk,jpg.jpg) ;
+         background-image: url(silk2.jpg) ;
         background-size: cover;
         background-position: center;
         border-radius: 20px;
@@ -101,6 +124,55 @@ background-repeat: no-repeat;
         border-radius: 20px;
         background-repeat: no-repeat;
     }
+    .card9{
+         background-image: url(kol.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card10{
+         background-image: url(ioo.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card11{
+         background-image: url(punjabi\ suit.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card12{
+         background-image: url(south.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card13{
+         background-image: url(kanjeevaram.jpg);
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card14{
+         background-image: url(pashmina.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
+    .card15{
+         background-image: url(dailyuse.jpg) ;
+        background-size: cover;
+        background-position: center;
+        border-radius: 20px;
+        background-repeat: no-repeat;
+    }
     button{
         color: rgb(241, 240, 240);
         background-color: rgb(5, 5, 5);
@@ -108,30 +180,38 @@ background-repeat: no-repeat;
     }
     .card p{
         color:white;
-        margin:0 0 30px 0;
+        margin:0 ;
 font-weight:bold;
 font: size 18px;
-margin-bottom: 10px;
+text-align: center;
     }
     .card button{
-        width:100px;
-        align-self: center;
+        width:150px;
+        align-self:center;
+        color:rgb (241,240,240);
+        padding:8px 0;
+        border-radius: 10px;
+        box-shadow: grey;
+        
     }
     </style>
 </head>
 <body>
-    <div><center><h1>✨GIDSPARKs Bridal✨</h1></center></div>
+    <div><center><h1>✨GIDSPARKs Bridal✨</h1></center>
+    <img src="" alt="">
+    </div>
+
     <nav>
         <ul>
             <li>Home</li>
-            <li>Bridal Collections</li>
-            <li>women</li>
-            <li>baby girl</li>
+            <li>Bridal makeup kit</li>
+            <li>Bridal lehanga</li>
+            <li>Bridal Sarees</li>
             <li>Contact</li>
         </ul>
     </nav>
     <div class="cards">
-        <div class=" card card1"><p>Bridal Makeup Kit at ₹999</p>
+        <div class=" card card1"><p>Bridal jewelery</p>
             <button>click here</button>
          </div>
         <div class=" card card2">
@@ -161,9 +241,38 @@ margin-bottom: 10px;
             <p>bandni saree</p>
               <button>click here</button>
             </div>
-
+ <div class="card card9">
+            <p>Kolkata Bridal wear</p>
+              <button>click here</button>
+            </div>
+             <div class="card card10">
+            <p>Manipuri bridal wear</p>
+              <button>click here</button>
+            </div>
+             <div class="card card11">
+            <p>punjabi suit</p>
+              <button>click here</button>
+            </div>
+            <div class="card card12">
+            <p>south indian sarees</p>
+              <button>click here</button>
+            </div>
+             <div class="card card13">
+            <p>kanjeevaram saree</p>
+              <button>click here</button>
+            </div>
+             <div class="card card14">
+            <p>pashmina sarees</p>
+              <button>click here</button>
+            </div>
+             <div class="card card15">
+            <p>Daily wear sarees</p>
+              <button>click here</button>
+            </div>
         
     </div>
+    
     <center><button>Shop Now</button></center>
+
 </body>
 </html>
